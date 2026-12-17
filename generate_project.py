@@ -1,4 +1,4 @@
-generate_project.py
+
 import os, zlib, base64, json
 
 P = (
